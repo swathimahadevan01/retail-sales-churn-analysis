@@ -9,7 +9,7 @@ Analysis of the UCI Online Retail II dataset (UK online retailer, Dec 2009 to De
 
 
 ## Data cleaning
-- Started with 1,067,371 rows; removed duplicates, missing customer IDs, cancellations and invalid quantities or prices, leaving 779,425 rows (5,878 customers).
+- Started with 1,067,371 rows; removed duplicates, missing customer IDs, cancellations and invalid quantities or prices, leaving 779,423 rows (5,878 customers).
 - Removed two bulk orders that were cancelled straight away, which were inflating revenue.
 
 ## Key findings
